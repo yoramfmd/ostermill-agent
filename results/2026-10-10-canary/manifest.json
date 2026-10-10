@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-10-10T15:55:33.416082+00:00",
+  "suite": "evals/golden.json",
+  "dataset_version": "golden-12-example-v1",
+  "dataset_sha256": "a504de924369dffa3cf049e8b686cd4fef0571ef808f187484a51b6fb664ed7c",
+  "fixture_hashes": {
+    "C01": "63315d7689f9f1bdf035001fca3cf2e3007eb1409f66c70f0c5c1a3f1732dd58",
+    "GR5-A1": "f1979eddcb4581bbf40cb4d78082587f78b740db6713072af60260307cd65f91"
+  },
+  "policy_sha256": "4a959d01aaeac5ee5ecaae80fe141256529ebf351384edd9529353dbfda027ef",
+  "implementation_hash": "83efdf3e8bd9c5474a54979ff1d89ae6718e3efd69188c0810659be24f511137",
+  "models": [
+    "gpt-6.1-sol",
+    "gpt-6-luna"
+  ],
+  "provider": "codex",
+  "repetitions": 1,
+  "jobs": 2,
+  "reasoning_effort": "low",
+  "order_seed": 20261010,
+  "grading": "deterministic case rubric plus independent SQLite state diff; explanations not semantically certified",
+  "synthetic_data": true,
+  "synthetic_provider": false,
+  "status": "completed",
+  "finished_at": "2026-10-10T15:55:56.895990+00:00"
+}

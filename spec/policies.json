@@ -1,0 +1,29 @@
+{
+  "version": "ostermill-example-1.0",
+  "authority": "rung-2-human-review",
+  "write_off_enabled": false,
+  "autonomous_send_enabled": false,
+  "small_balance_floor_cents": 2500,
+  "floor_provenance": "Example-only parameter. The book gives $9 and $11 cases, not a numerical floor. Exactly $25 is routed for review.",
+  "currency": "USD",
+  "max_model_calls": 1,
+  "wall_clock_seconds": 90,
+  "max_output_tokens": 1400,
+  "confidence_escalation_threshold": 0.75,
+  "confidence_provenance": "Example-only routing threshold; model confidence is not calibrated probability.",
+  "profiles": {
+    "launch": {"crm_notes": false, "recent_change_days": null},
+    "post-incident": {"crm_notes": true, "recent_change_days": 7}
+  },
+  "required_sources": ["receivables", "history", "remittances", "sales", "call_log", "customer_replies"],
+  "queue_owner": "R. Vaughn",
+  "escalation_owner": "M. Ellery",
+  "allowed_actions": ["draft", "hold"],
+  "allowed_templates": ["standard", "first_notice", "short", "partial_payment"],
+  "reason_codes": ["ordinary", "payment_in_transit", "promise_to_pay", "suspected_dispute", "active_negotiation", "unverified_waiver", "contact_hold", "uncertain_record"],
+  "implementation_notes": [
+    "One bounded inference replaces the story's multi-call implementation. Forty calls and 90 seconds are story ceilings, not target usage.",
+    "Customer text uses approved templates selected by the model. This makes the ban on new terms enforceable without claiming a regex understands every threat.",
+    "The book's 0.82 tone classifier is not reproduced without its model or calibration data. Template choice is this example's tone mitigation."
+  ]
+}

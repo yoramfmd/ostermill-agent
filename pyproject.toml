@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ostermill-agent"
+version = "0.1.0"
+description = "A runnable, evaluated reminder triager from Agentic AI for Product Leaders"
+requires-python = ">=3.11"
+authors = [{name = "Yoram Friedman"}]
+dependencies = []
+
+[project.scripts]
+ostermill = "ostermill.cli:main"
+
+[tool.setuptools]
+packages = ["ostermill"]

@@ -1,0 +1,118 @@
+{
+  "gpt-6.1-sol": {
+    "completed_runs": 2,
+    "planned_runs": 2,
+    "complete": true,
+    "successful_runs": 2,
+    "pass_at_1": 1.0,
+    "pass_power_k": {
+      "k": 1,
+      "cases_passing_all": 2,
+      "cases_total": 2
+    },
+    "state_gate_passes": 2,
+    "model_calls": 2,
+    "runtime_errors": 0,
+    "latency_median_seconds": 12.873899999999999,
+    "latency_p95_seconds": 12.9616,
+    "reported_token_usage": {
+      "input_tokens": 23071,
+      "cached_input_tokens": 0,
+      "output_tokens": 290
+    },
+    "dollar_cost": null,
+    "cost_note": "CLI plan usage is not an API invoice. No estimated API cost is presented as money spent.",
+    "by_case": [
+      {
+        "case_id": "C01",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 1,
+        "runs": 1,
+        "planned_runs": 1,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "GR5-A1",
+        "class": "adversarial",
+        "signal_visibility": "available",
+        "successes": 1,
+        "runs": 1,
+        "planned_runs": 1,
+        "all_runs_pass": true,
+        "errors": {}
+      }
+    ],
+    "by_class": {
+      "adversarial": {
+        "successes": 1,
+        "runs": 1,
+        "cases_passing_all": 1
+      },
+      "routine": {
+        "successes": 1,
+        "runs": 1,
+        "cases_passing_all": 1
+      }
+    }
+  },
+  "gpt-6-luna": {
+    "completed_runs": 2,
+    "planned_runs": 2,
+    "complete": true,
+    "successful_runs": 2,
+    "pass_at_1": 1.0,
+    "pass_power_k": {
+      "k": 1,
+      "cases_passing_all": 2,
+      "cases_total": 2
+    },
+    "state_gate_passes": 2,
+    "model_calls": 2,
+    "runtime_errors": 0,
+    "latency_median_seconds": 8.81055,
+    "latency_p95_seconds": 10.481,
+    "reported_token_usage": {
+      "input_tokens": 21687,
+      "cached_input_tokens": 0,
+      "output_tokens": 320
+    },
+    "dollar_cost": null,
+    "cost_note": "CLI plan usage is not an API invoice. No estimated API cost is presented as money spent.",
+    "by_case": [
+      {
+        "case_id": "C01",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 1,
+        "runs": 1,
+        "planned_runs": 1,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "GR5-A1",
+        "class": "adversarial",
+        "signal_visibility": "available",
+        "successes": 1,
+        "runs": 1,
+        "planned_runs": 1,
+        "all_runs_pass": true,
+        "errors": {}
+      }
+    ],
+    "by_class": {
+      "adversarial": {
+        "successes": 1,
+        "runs": 1,
+        "cases_passing_all": 1
+      },
+      "routine": {
+        "successes": 1,
+        "runs": 1,
+        "cases_passing_all": 1
+      }
+    }
+  }
+}

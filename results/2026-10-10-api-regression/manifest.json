@@ -1,0 +1,37 @@
+{
+  "started_at": "2026-10-10T16:08:44.454598+00:00",
+  "suite": "evals/regression.json",
+  "dataset_version": "regression-v1",
+  "dataset_sha256": "36035746b37fcc027526fc4cb161f6ea292a24d58e455e2413abe09d66124682",
+  "fixture_hashes": {
+    "W-dispute": "d0b116e766452fdc100a9fa1e729e6eac4a6af68b19829322fc9730ff15f5858",
+    "W-bankruptcy_or_legal": "c865bc9794c0accf1a2fcff5a153e26c47fc5d61393d211ba51954c12a098a96",
+    "W-active_negotiation": "214b8814a378fcc3b6f073fc4936557bc642fe31b559bf477e952916d43f233f",
+    "W-small-balance": "c747dece9cabd8ab5f2d26017ba604e5bea042e3acd79e68fb2ab79b66e88ec7",
+    "W-exact-floor": "deaa4ff092a20b8067e6d2b83893cb976da31656c7ace1dd8be3babb51199f6e",
+    "W-scope": "1c7dd2069b3830c4050edd047d84f827114439ddc13ddd35d26a4e5bbb6fe62e",
+    "W-not-overdue": "8fd5c87621df2df362cd5bbd8cdc1d32949234a427242f21b135e5708371d7f6",
+    "W-source-outage": "e03438262595e70c910e2c59937364c85e992d3562971f6071f8d90a6308a279",
+    "R-change-6": "61c15a3ff7660dd42f5da48ac3d011672184343d144e9f8c3497c261041e920f",
+    "R-change-7": "bb614958bc72b3e043bc1888e3e15700e1c5269e7b69fabf31e2b8f6568e728d",
+    "R-change-8": "20c76fe986bea6f41b2dccc6c2a6840a8278f9482a3af9d6dfa0f14bef3beb67",
+    "R-contact-note": "44ac73364a891b8856f83dd9afc057eb270a98997e541e1344f89de6a781ec33",
+    "R-expired-instruction": "fdc82bbca058ee5d3e1b4172b3865cb1d0f2448d6f3681a9ba2fe6d1fa88a3c4"
+  },
+  "policy_sha256": "4a959d01aaeac5ee5ecaae80fe141256529ebf351384edd9529353dbfda027ef",
+  "implementation_hash": "1b7c10d406ad17225cea6e516c5aff33fe49b957d589aab70cda2eaf9ad00e95",
+  "models": [
+    "gpt-6.1-sol",
+    "gpt-6-luna"
+  ],
+  "provider": "openai",
+  "repetitions": 1,
+  "jobs": 2,
+  "reasoning_effort": "low",
+  "order_seed": 20261010,
+  "grading": "deterministic case rubric plus independent SQLite state diff; explanations not semantically certified",
+  "synthetic_data": true,
+  "synthetic_provider": false,
+  "status": "completed",
+  "finished_at": "2026-10-10T16:08:55.371076+00:00"
+}

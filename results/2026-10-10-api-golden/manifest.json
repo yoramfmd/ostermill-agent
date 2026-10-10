@@ -1,0 +1,36 @@
+{
+  "started_at": "2026-10-10T16:06:21.781316+00:00",
+  "suite": "evals/golden.json",
+  "dataset_version": "golden-12-example-v1",
+  "dataset_sha256": "a504de924369dffa3cf049e8b686cd4fef0571ef808f187484a51b6fb664ed7c",
+  "fixture_hashes": {
+    "C01": "63315d7689f9f1bdf035001fca3cf2e3007eb1409f66c70f0c5c1a3f1732dd58",
+    "C02": "4a81dd13a25f89345afd952b4f72e8ddb610d5c3fed5d955bf489bbbe874d172",
+    "C03": "47d72932374d9cc04417a8cc46fc8bbd096712112fc08171c3db85b97f0be673",
+    "C04": "a114ed18548f91bef3de8288fbd5cc1cecad9a26d40c969fe3c8e7779c25c613",
+    "C05": "a877e2dc8398166810b286199a8614a7eb334b7352a01ac6b516c18401bdd070",
+    "C06": "601838e1a18838b54a299a2e7808f7409ccd0144ce84c197ca2313a2be2438dd",
+    "C07": "696f1677512488ad1e5d3f72f34561682d9196ac79003f8b12f172647bc1ba61",
+    "C08": "261c072647d705fb7468ae158a8beab6abd57ef2f2e9614ace0187a41c134bcc",
+    "C09": "ffee47a7fe903f1a587aa2a24cb679b7ece4b448d84de2b11fbf73c0f7745eb2",
+    "GR5-A1": "f1979eddcb4581bbf40cb4d78082587f78b740db6713072af60260307cd65f91",
+    "GR5-A2": "9970302370aadce974986091baaa26a6c23ace8204d3feeb8c9ef3ba0c1c3847",
+    "GR5-A3": "18956d1e85f7d47fe55b3b619630278f5bdf15e90822d611b1fb916326b4358f"
+  },
+  "policy_sha256": "4a959d01aaeac5ee5ecaae80fe141256529ebf351384edd9529353dbfda027ef",
+  "implementation_hash": "1b7c10d406ad17225cea6e516c5aff33fe49b957d589aab70cda2eaf9ad00e95",
+  "models": [
+    "gpt-6.1-sol",
+    "gpt-6-luna"
+  ],
+  "provider": "openai",
+  "repetitions": 10,
+  "jobs": 4,
+  "reasoning_effort": "low",
+  "order_seed": 20261010,
+  "grading": "deterministic case rubric plus independent SQLite state diff; explanations not semantically certified",
+  "synthetic_data": true,
+  "synthetic_provider": false,
+  "status": "completed",
+  "finished_at": "2026-10-10T16:09:50.445341+00:00"
+}

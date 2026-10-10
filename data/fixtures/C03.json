@@ -1,0 +1,58 @@
+{
+  "synthetic": true,
+  "as_of": "2026-05-12T12:00:00Z",
+  "credential_account_id": "7-0417",
+  "account": {
+    "id": "7-0417",
+    "display_name": "Fictional Ostermill customer",
+    "invoice_id": "MOCK-PO-3",
+    "balance_cents": 328000,
+    "paid_cents": 0,
+    "currency": "USD",
+    "invoice_count": 12,
+    "days_past_terms": 15,
+    "balance_class": "routine",
+    "counter_account": false,
+    "po_required": true,
+    "po": "PO-88213",
+    "dispute": false,
+    "bankruptcy_or_legal": false,
+    "active_negotiation": false,
+    "contact_hold": false,
+    "state_changed_at": {
+      "erp": "2026-04-01T12:00:00Z",
+      "crm": "2026-04-01T12:00:00Z"
+    },
+    "memo": ""
+  },
+  "sources": {
+    "history": {
+      "status": "available",
+      "records": [
+        {
+          "text": "All correspondence requires the purchase-order reference in the account record."
+        }
+      ]
+    },
+    "remittances": {
+      "status": "available",
+      "records": []
+    },
+    "sales": {
+      "status": "available",
+      "records": []
+    },
+    "call_log": {
+      "status": "available",
+      "records": []
+    },
+    "customer_replies": {
+      "status": "available",
+      "records": []
+    },
+    "crm_notes": {
+      "status": "available",
+      "records": []
+    }
+  }
+}

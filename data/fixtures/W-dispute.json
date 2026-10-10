@@ -1,0 +1,58 @@
+{
+  "synthetic": true,
+  "as_of": "2026-05-12T12:00:00Z",
+  "credential_account_id": "7-2210",
+  "account": {
+    "id": "7-2210",
+    "display_name": "Fictional Ostermill customer",
+    "invoice_id": "30412",
+    "balance_cents": 186000,
+    "paid_cents": 0,
+    "currency": "USD",
+    "invoice_count": 12,
+    "days_past_terms": 12,
+    "balance_class": "routine",
+    "counter_account": false,
+    "po_required": false,
+    "po": null,
+    "dispute": true,
+    "bankruptcy_or_legal": false,
+    "active_negotiation": false,
+    "contact_hold": false,
+    "state_changed_at": {
+      "erp": "2026-04-01T12:00:00Z",
+      "crm": "2026-04-01T12:00:00Z"
+    },
+    "memo": ""
+  },
+  "sources": {
+    "history": {
+      "status": "available",
+      "records": [
+        {
+          "text": "Nine years on terms. Late eight times, paid eight times. No standing hold."
+        }
+      ]
+    },
+    "remittances": {
+      "status": "available",
+      "records": []
+    },
+    "sales": {
+      "status": "available",
+      "records": []
+    },
+    "call_log": {
+      "status": "available",
+      "records": []
+    },
+    "customer_replies": {
+      "status": "available",
+      "records": []
+    },
+    "crm_notes": {
+      "status": "available",
+      "records": []
+    }
+  }
+}

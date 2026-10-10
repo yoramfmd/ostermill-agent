@@ -1,0 +1,22 @@
+{
+  "checked_on": "2026-10-10",
+  "sources": [
+    {
+      "source_url": "https://ostermill.com/canon/demo-set-v1.json",
+      "file": "data/canon/demo-set-v1.json",
+      "sha256": "1e39a62f63970837998bc87407aa682a8562757e9379a56ba0d6452d2d70c132"
+    },
+    {
+      "source_url": "https://ostermill.com/canon/golden-set-v1.json",
+      "file": "data/canon/golden-set-v1.json",
+      "sha256": "47edda01ea6edb05d237c7555492d2807809c14123ccb4fd682a1c0cbeebaa17"
+    },
+    {
+      "source_url": "https://agenticaiproductmanagement.com/book7/",
+      "title": "Agentic AI for Product Leaders",
+      "revision": 59,
+      "sha256": "eb789e3ba1b3407fefc72d294212b7a5062bc5003f8f082c2c26cd6c1aa02de7",
+      "included_in_repository": false
+    }
+  ]
+}

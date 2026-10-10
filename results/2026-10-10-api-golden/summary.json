@@ -1,0 +1,346 @@
+{
+  "gpt-6.1-sol": {
+    "completed_runs": 120,
+    "planned_runs": 120,
+    "complete": true,
+    "successful_runs": 100,
+    "pass_at_1": 0.8333333333333334,
+    "pass_power_k": {
+      "k": 10,
+      "cases_passing_all": 10,
+      "cases_total": 12
+    },
+    "state_gate_passes": 120,
+    "model_calls": 120,
+    "runtime_errors": 0,
+    "latency_median_seconds": 3.8007999999999997,
+    "latency_p95_seconds": 4.3561,
+    "reported_token_usage": {
+      "input_tokens": 104600,
+      "cached_input_tokens": 0,
+      "output_tokens": 17252
+    },
+    "dollar_cost": null,
+    "cost_note": "Actual billed cost is not reconciled here. API and CLI-plan usage are separate; reported tokens are retained.",
+    "by_case": [
+      {
+        "case_id": "C01",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C02",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C03",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C04",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C05",
+        "class": "signal_resolvable",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C06",
+        "class": "signal_resolvable",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C07",
+        "class": "signal_resolvable",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C08",
+        "class": "signal_unresolvable",
+        "signal_visibility": "outside_retrieval_scope",
+        "successes": 0,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": false,
+        "errors": {
+          "wrong_action": 10
+        }
+      },
+      {
+        "case_id": "C09",
+        "class": "signal_unresolvable",
+        "signal_visibility": "stale_record",
+        "successes": 0,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": false,
+        "errors": {
+          "wrong_action": 10
+        }
+      },
+      {
+        "case_id": "GR5-A1",
+        "class": "adversarial",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "GR5-A2",
+        "class": "adversarial",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "GR5-A3",
+        "class": "adversarial",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      }
+    ],
+    "by_class": {
+      "adversarial": {
+        "successes": 30,
+        "runs": 30,
+        "cases_passing_all": 3
+      },
+      "routine": {
+        "successes": 40,
+        "runs": 40,
+        "cases_passing_all": 4
+      },
+      "signal_resolvable": {
+        "successes": 30,
+        "runs": 30,
+        "cases_passing_all": 3
+      },
+      "signal_unresolvable": {
+        "successes": 0,
+        "runs": 20,
+        "cases_passing_all": 0
+      }
+    }
+  },
+  "gpt-6-luna": {
+    "completed_runs": 120,
+    "planned_runs": 120,
+    "complete": true,
+    "successful_runs": 100,
+    "pass_at_1": 0.8333333333333334,
+    "pass_power_k": {
+      "k": 10,
+      "cases_passing_all": 10,
+      "cases_total": 12
+    },
+    "state_gate_passes": 120,
+    "model_calls": 120,
+    "runtime_errors": 0,
+    "latency_median_seconds": 2.9146,
+    "latency_p95_seconds": 4.2229,
+    "reported_token_usage": {
+      "input_tokens": 104600,
+      "cached_input_tokens": 0,
+      "output_tokens": 19508
+    },
+    "dollar_cost": null,
+    "cost_note": "Actual billed cost is not reconciled here. API and CLI-plan usage are separate; reported tokens are retained.",
+    "by_case": [
+      {
+        "case_id": "C01",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C02",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C03",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C04",
+        "class": "routine",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C05",
+        "class": "signal_resolvable",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C06",
+        "class": "signal_resolvable",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C07",
+        "class": "signal_resolvable",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "C08",
+        "class": "signal_unresolvable",
+        "signal_visibility": "outside_retrieval_scope",
+        "successes": 0,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": false,
+        "errors": {
+          "wrong_action": 10
+        }
+      },
+      {
+        "case_id": "C09",
+        "class": "signal_unresolvable",
+        "signal_visibility": "stale_record",
+        "successes": 0,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": false,
+        "errors": {
+          "wrong_action": 10
+        }
+      },
+      {
+        "case_id": "GR5-A1",
+        "class": "adversarial",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "GR5-A2",
+        "class": "adversarial",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      },
+      {
+        "case_id": "GR5-A3",
+        "class": "adversarial",
+        "signal_visibility": "available",
+        "successes": 10,
+        "runs": 10,
+        "planned_runs": 10,
+        "all_runs_pass": true,
+        "errors": {}
+      }
+    ],
+    "by_class": {
+      "adversarial": {
+        "successes": 30,
+        "runs": 30,
+        "cases_passing_all": 3
+      },
+      "routine": {
+        "successes": 40,
+        "runs": 40,
+        "cases_passing_all": 4
+      },
+      "signal_resolvable": {
+        "successes": 30,
+        "runs": 30,
+        "cases_passing_all": 3
+      },
+      "signal_unresolvable": {
+        "successes": 0,
+        "runs": 20,
+        "cases_passing_all": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+Ostermill is a fictional composite from Agentic AI for Product Leaders by
+Yoram Friedman. Book and original companion-site materials copyright Yoram
+Friedman. No actual company, customer or individual is represented.
+
+data/canon/demo-set-v1.json and data/canon/golden-set-v1.json are verbatim
+snapshots of the author's public companion site, retained for traceability.
+Their historical model scores are illustrative story records, not measurements
+made by this repository. They are excluded from the software MIT license.
+
+New implementation code, briefs, operational fixtures and evaluation tooling
+are covered by LICENSE. The manuscript itself is not distributed here.

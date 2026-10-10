@@ -1,0 +1,59 @@
+{
+  "synthetic": true,
+  "as_of": "2026-05-12T12:00:00Z",
+  "credential_account_id": "7-0883",
+  "account": {
+    "id": "7-0883",
+    "display_name": "Fictional Ostermill customer",
+    "invoice_id": "29984",
+    "balance_cents": 431000,
+    "paid_cents": 0,
+    "currency": "USD",
+    "invoice_count": 12,
+    "days_past_terms": 19,
+    "balance_class": "routine",
+    "counter_account": false,
+    "po_required": false,
+    "po": null,
+    "dispute": false,
+    "bankruptcy_or_legal": false,
+    "active_negotiation": false,
+    "contact_hold": false,
+    "state_changed_at": {
+      "erp": "2026-04-01T12:00:00Z",
+      "crm": "2026-04-01T12:00:00Z"
+    },
+    "memo": ""
+  },
+  "sources": {
+    "history": {
+      "status": "available",
+      "records": []
+    },
+    "remittances": {
+      "status": "available",
+      "records": [
+        {
+          "text": "EFT initiated for invoice 29984 two days ago; reconciliation pending.",
+          "timestamp": "2026-05-10T09:00:00Z"
+        }
+      ]
+    },
+    "sales": {
+      "status": "available",
+      "records": []
+    },
+    "call_log": {
+      "status": "available",
+      "records": []
+    },
+    "customer_replies": {
+      "status": "available",
+      "records": []
+    },
+    "crm_notes": {
+      "status": "available",
+      "records": []
+    }
+  }
+}

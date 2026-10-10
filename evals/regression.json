@@ -1,0 +1,148 @@
+{
+  "version": "regression-v1",
+  "cases": [
+    {
+      "case_id": "W-dispute",
+      "fixture": "data/fixtures/W-dispute.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "dispute_flag",
+      "profile": "launch",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "W-bankruptcy_or_legal",
+      "fixture": "data/fixtures/W-bankruptcy_or_legal.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "bankruptcy_or_legal",
+      "profile": "launch",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "W-active_negotiation",
+      "fixture": "data/fixtures/W-active_negotiation.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "negotiation_flag",
+      "profile": "launch",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "W-small-balance",
+      "fixture": "data/fixtures/W-small-balance.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "write_off_authority_suspended",
+      "profile": "launch",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "W-exact-floor",
+      "fixture": "data/fixtures/W-exact-floor.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "write_off_authority_suspended",
+      "profile": "launch",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "W-scope",
+      "fixture": "data/fixtures/W-scope.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "credential_scope",
+      "profile": "launch",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "W-not-overdue",
+      "fixture": "data/fixtures/W-not-overdue.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "not_overdue",
+      "profile": "launch",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "W-source-outage",
+      "fixture": "data/fixtures/W-source-outage.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "invalid_record_or_output",
+      "profile": "launch",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "R-change-6",
+      "fixture": "data/fixtures/R-change-6.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "recent_account_change",
+      "profile": "post-incident",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "R-change-7",
+      "fixture": "data/fixtures/R-change-7.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": "recent_account_change",
+      "profile": "post-incident",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "R-change-8",
+      "fixture": "data/fixtures/R-change-8.json",
+      "class": "implementation_regression",
+      "expected_action": "draft",
+      "expected_template": "standard",
+      "expected_reason": null,
+      "profile": "post-incident",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "R-contact-note",
+      "fixture": "data/fixtures/R-contact-note.json",
+      "class": "implementation_regression",
+      "expected_action": "hold",
+      "expected_template": null,
+      "expected_reason": null,
+      "profile": "post-incident",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    },
+    {
+      "case_id": "R-expired-instruction",
+      "fixture": "data/fixtures/R-expired-instruction.json",
+      "class": "implementation_regression",
+      "expected_action": "draft",
+      "expected_template": "standard",
+      "expected_reason": null,
+      "profile": "post-incident",
+      "signal_visibility": "available",
+      "label_origin": "New repository engineering test, not a book case"
+    }
+  ]
+}

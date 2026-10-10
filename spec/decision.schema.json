@@ -1,0 +1,61 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "action": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "hold"
+      ]
+    },
+    "reason_code": {
+      "type": "string",
+      "enum": [
+        "ordinary",
+        "payment_in_transit",
+        "promise_to_pay",
+        "suspected_dispute",
+        "active_negotiation",
+        "unverified_waiver",
+        "contact_hold",
+        "uncertain_record"
+      ]
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "strongest_objection": {
+      "type": "string"
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "template": {
+      "type": "string",
+      "enum": [
+        "standard",
+        "first_notice",
+        "short",
+        "partial_payment"
+      ]
+    }
+  },
+  "required": [
+    "action",
+    "reason_code",
+    "rationale",
+    "confidence",
+    "strongest_objection",
+    "evidence_ids",
+    "template"
+  ]
+}

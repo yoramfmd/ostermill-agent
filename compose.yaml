@@ -1,0 +1,10 @@
+services:
+  agent:
+    build: .
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    volumes:
+      - agent-state:/app/.runtime
+    command: ["run", "--case", "C01", "--provider", "offline"]
+volumes:
+  agent-state:
