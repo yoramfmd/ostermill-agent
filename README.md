@@ -6,6 +6,8 @@ An overdue invoice arrives. The agent reads the records it is allowed to read, d
 
 Ostermill, its people, customers and accounts are fictional. The model calls and evaluation measurements in this repository are real; the records are synthetic. The original website replays are preserved separately and are never presented as measured Sol or Luna performance.
 
+**Measured API results:** Sol and Luna each passed **100/120 runs (83.3%)**. Both consistently missed the dispute and stale-sales cases. [The results](results/README.md) retain every run, explain the failures and distinguish business judgment from implementation checks. Median runtime was 3.80 seconds for Sol and 2.91 seconds for Luna.
+
 ## Start here
 
 ```bash

@@ -15,6 +15,6 @@ Initial release prepared October 10, 2026.
 
 The public repository excludes environment files, local databases, virtual environments, host credentials, private profile material and the manuscript. Its source datasets are the fictional published Ostermill records. The book and companion site were read, not modified.
 
-Docker is not installed on the preparation host, so the local Docker path was not claimed as tested. The included GitHub Actions workflow builds and runs the image and tests Python 3.11 through 3.14. Its actual result should be checked at the published commit; a workflow file alone is not evidence that CI ran.
+[GitHub Actions run 38066901431](https://github.com/yoramfmd/ostermill-agent/actions/runs/38066901431) passed on the published implementation commit `09f10e6fae89a6de1a526697b549bf5bb43c58d4`. All four Python jobs (3.11, 3.12, 3.13 and 3.14) passed the unit tests, project integrity checks, offline agent run and evaluation-harness smoke run. The separate container job built the Docker image and ran the ordinary offline case successfully. Docker is not installed on the preparation host; the container evidence is the completed GitHub job. These engineering checks do not require a perfect business-evaluation score.
 
 API results show equal scores with two systematic missing-data failures. Passing technical state checks is not semantic certification or production readiness. See `results/README.md` for the actual comparison and limitations.
