@@ -76,7 +76,7 @@ SANDBOX_PASSCODE=choose-one LOCAL_BASE_URL=http://127.0.0.1:8000 python3 -m oste
 python3 scripts/measure_sandbox.py
 ```
 
-The second command starts both builds, sends the twelve fixtures through the door three times each, and writes the table of results and reply times to `.runtime/sandbox-measure/report.md`. The labels never reach the door.
+The first command serves the pages on `http://127.0.0.1:8100`. The second starts both builds, sends the twelve fixtures through the door three times each, and writes the table of results and reply times to `.runtime/sandbox-measure/report.md`. The labels never reach the door.
 
 ## The queue
 
