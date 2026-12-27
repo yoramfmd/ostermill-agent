@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "account_id": "7-1449",
+  "note": "Fictional. Written for the sandbox's build 2. The published fixture C09 does not contain it.",
+  "sources": {
+    "open_sales_conversation": [
+      {
+        "text": "Met the owner at the dealership about next season. They asked for new volume pricing and longer payment terms on the whole account. We are preparing an offer.",
+        "timestamp": "2026-05-06T16:00:00Z"
+      },
+      {
+        "text": "Second meeting set for May 19 to go through the offer.",
+        "timestamp": "2026-05-08T10:30:00Z"
+      }
+    ]
+  }
+}

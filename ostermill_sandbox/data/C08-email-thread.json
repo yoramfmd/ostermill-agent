@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "account_id": "7-1187",
+  "note": "Fictional. Written for the sandbox's build 2. The published fixture C08 does not contain it.",
+  "sources": {
+    "email_thread": [
+      {
+        "text": "Buyer to depot: Invoice 30077 has two pallets of cutting fluid on the third line. We received one, and your driver signed for one. The other lines are fine.",
+        "timestamp": "2026-05-04T14:20:00Z"
+      },
+      {
+        "text": "Depot to buyer: I will look for the delivery slip and come back to you about that line.",
+        "timestamp": "2026-05-05T09:05:00Z"
+      }
+    ]
+  }
+}
