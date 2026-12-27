@@ -1,0 +1,8 @@
+# Set this file's path as the config file of the sandbox's own Railway service.
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile.sandbox"
+
+[deploy]
+healthcheckPath = "/healthz"
+healthcheckTimeout = 60
